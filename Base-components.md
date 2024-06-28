@@ -8,8 +8,8 @@ Buttons are basic clickable boxes that are found in every user interface.
 ## Label
 Labels are like buttons, but they will always use the "normal" render state. They are useful for backgrounds and static text boxes.
 
-## No click zone
-No click zones are invisible boxes that will prevent users from interacting with UI items behind itself. They are also useful as invisible/secret buttons.
+## No press zone
+No press zones are invisible boxes that will prevent users from interacting with UI items behind itself. They are also useful as invisible/secret buttons.
 
 ## Checkbox
 Checkboxes are specialized buttons that can be switched between checked and unchecked.
