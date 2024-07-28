@@ -25,6 +25,9 @@ Toggles are just an alternative form of checkboxes. They can be toggled on or of
 ## Slider
 Sliders allow users to change a value by moving a handle with their cursor. The value will be between 0 and 1, but you can convert it to a more useful number with tux.utils.denormalize.
 
+## Single input
+Single inputs allow users to edit just one line of text. Unfortunately, this component is not quite finished yet, so there's no ability to navigate text with cursor keys, highlight text, or click on specific characters.
+
 # Data options
 Any components that need to preserve data between frames (like sliders, checkboxes, or inputs) need to be provided a data table that is stored outside of love.update (). These tables are how these components keep track of their state.
 
