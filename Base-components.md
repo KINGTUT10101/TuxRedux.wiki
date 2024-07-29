@@ -42,7 +42,7 @@ Any components that need to preserve data between frames (like sliders, checkbox
 	    tux.show.slider ({data = sliderData1}, 150, 300, 200, 50)
 	    tux.show.slider ({data = sliderData2}, 150, 500, 200, 50)
     end
-If you can to sync two UI items, just reuse the same data table for each of them.
+If you want to sync two UI items, just reuse the same data table for each of them.
     
     local sliderDataMaster = {value = 0}
     
