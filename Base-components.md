@@ -119,15 +119,20 @@ Shows an image somewhere in the component. The image will be placed opposite of 
 
     tux.show.label({image = myCustomImage}, 450, 350, 100, 200) -- Shows a label with a custom image object
 
-## scale
+## iscale
 Determines how large the image will be. For example, if scale = 2 then the image will be twice as big. Defaults to 1.
 
     tux.show.label({image = myCustomImage, scale = 2}, 450, 350, 100, 200) -- Shows our custom image twice as big
 
 ## font
-Determines which font is used for rendering text. The font should be a LOVE2D [Font object](https://love2d.org/wiki/Font).
+Determines which font is used for rendering text. The font should be a LOVE2D [Font object](https://love2d.org/wiki/Font). Defaults to the default font.
 
     tux.show.label({text = "FooBar", font = myCustomFont}, 450, 350, 100, 200) -- Now our text will have use the custom font
+
+## fsize
+Determines the font size of the text. If you supply this without setting the font attribute, it will use the default font instead.
+
+    tux.show.label({text = "FooBar", font = myCustomFont, fsize = 12}, 450, 350, 100, 200) -- Now our text will have use the custom font
 
 ## tooltip
 Shows text near the user's cursor when it's hovering over a UI item. Tooltip data is provided in a table with the following keys: text and align. Text is a simple string value and align can be either auto, left, center, or right. Auto will move the text so it doesn't render off-screen and is also the default align value.
