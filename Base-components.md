@@ -57,15 +57,15 @@ If you want to sync two UI items, just reuse the same data table for each of the
 # Common options
 Many options are reused among the vanilla components, so they have been documented here once to reduce redundancy.
 
-## color
+## colors
 Determines the colors of the foreground and background portions of a component. Foreground generally refers to text, while background generally refers to niceslices. 
 If no value is provided then the default Tux colors will be used. 
 
-    tux.show.button ({color = nil}, 450, 350, 100, 200) -- Uses default tux colors
+    tux.show.button ({colors = nil}, 450, 350, 100, 200) -- Uses default tux colors
 
 If a single table is provided, it will apply only to the background.
 
-    tux.show.label({color = {1, 0, 1, 1}}, 450, 350, 100, 200) -- Colors the background red
+    tux.show.label({colors = {1, 0, 1, 1}}, 450, 350, 100, 200) -- Colors the background red
 
 If a table of the form color.state.colorType.colorTable is provided, then both the foreground and background colors will be set, and the color will depend on the component's state.
 
@@ -84,7 +84,7 @@ If a table of the form color.state.colorType.colorTable is provided, then both t
         },
     }
     
-    tux.show.label({color = fullColor}, 450, 350, 100, 200) -- Colors the background and foreground depending on the state
+    tux.show.label({colors = fullColor}, 450, 350, 100, 200) -- Colors the background and foreground depending on the state
 
 ## slices
 Determines which nineslice objects are used to render the backgrounds of components. There should be one slice for each render state: normal, hover, and held. These slices should be placed into a single table.
